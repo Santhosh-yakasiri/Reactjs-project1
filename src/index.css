@@ -1,0 +1,54 @@
+
+body{
+  background-color: black;
+  color: #EB770C;
+
+}
+#root{
+ border: 30px sloid aqua;
+
+}
+h1{
+  text-align: center;
+  font-size: 50px;
+  color:chartreuse
+}
+#box{
+  background-image: url("public/reactlogo.jpg");
+  height: 400px;
+  width: 400px;
+}
+#bb1{
+  height: 300px;
+  width: 650px;
+  border: 3px solid orange;
+  border-radius: 20px;
+  background-color: black;
+  color: aqua;
+  font-size: 20px;
+  margin-top :100px ;
+  margin-left: 300px;
+  
+
+}
+img{
+  height: 100px;
+  width: 130px
+}
+/* #h{
+  text-align: center;
+  font-size: 30px;
+} */
+ #r1{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 20px;
+
+  
+ }
+ .r2{
+  padding-left: 120px;
+ }
